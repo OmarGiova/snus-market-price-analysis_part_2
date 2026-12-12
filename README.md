@@ -28,4 +28,4 @@ To avoid small-sample noise or skewed averages, I separated White and Brown Snus
 <img width="3008" height="1930" alt="Top 10 Brown Snus Brands (Sorted by Median Price)" src="https://github.com/user-attachments/assets/c0123cb6-a05b-4e84-949b-1cfb5cfc6937" />
 
 ## The Code
-The full analysis, data checks, and visualization code can be found in `snus_analysis.ipynb`.
+The full analysis, data checks, and visualization code can be found in `snus_analysis_part2.ipynb`.
